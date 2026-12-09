@@ -1,0 +1,13 @@
+{
+  "name": "student-academic-performance-management",
+  "version": "1.0.0",
+  "description": "Student academic and performance management using MongoDB Atlas and Node.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.8.0"
+  }
+}
